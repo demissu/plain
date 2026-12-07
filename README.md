@@ -6,6 +6,12 @@ A minimal, native text editor for macOS. Built with Swift, SwiftUI and AppKit, w
 
 [Download v1.0.0 for Apple Silicon](https://github.com/demissu/plain/releases/download/v1.0.0/plain-1.0-arm64.dmg) · [All releases](https://github.com/demissu/plain/releases)
 
+## Screenshots
+
+| Light | Dark |
+|:--:|:--:|
+| ![plain. in light mode](screenshots/light.webp) | ![plain. in dark mode](screenshots/dark.webp) |
+
 ## Features
 
 - Native document windows and automatic saving
