@@ -1,0 +1,11 @@
+.DS_Store
+build/
+build-release/
+dist/
+DerivedData/
+*.xcodeproj/
+*.xcuserstate
+xcuserdata/
+*.bak
+.env
+.env.*

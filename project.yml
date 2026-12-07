@@ -1,0 +1,22 @@
+name: plain
+
+options:
+  deploymentTarget:
+    macOS: '14.0'
+
+settings:
+  base:
+    SWIFT_VERSION: '5.0'
+    CODE_SIGN_IDENTITY: '-'
+    CODE_SIGN_STYLE: Manual
+    ENABLE_DEBUG_DYLIB: NO
+
+targets:
+  plain:
+    type: application
+    platform: macOS
+    sources: [App]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.furkaneldem.plain
+        INFOPLIST_FILE: App/Info.plist
